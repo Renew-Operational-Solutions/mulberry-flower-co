@@ -22,3 +22,7 @@ The inquiry form is a Jotform embedded in the page (form 263256506530050).
 ## Editing text
 
 Open `public/index.html` on GitHub, click the pencil icon, change the words, and commit. Cloudflare updates the live site in about a minute.
+
+## Updating prices
+
+Prices live only in the PDF. To change them, replace `public/files/wedding-pricing-guide.pdf` with a new PDF of the same name and commit. The website button keeps working with no other changes.
